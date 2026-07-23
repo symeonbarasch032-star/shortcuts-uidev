@@ -13,6 +13,10 @@
     { "group": "Design", "label": "Zoom to Fit", "keys": ["⇧", "1"] },
     { "group": "Design", "label": "Insert Frame", "keys": ["F"] },
     { "group": "Design", "label": "Create Component", "keys": ["⌘", "⌥", "K"] },
+    { "group": "Browser", "label": "New Tab", "keys": ["⌘", "T"] },
+    { "group": "Browser", "label": "Reopen Closed Tab", "keys": ["⌘", "⇧", "T"] },
+    { "group": "Browser", "label": "Focus Address Bar", "keys": ["⌘", "L"] },
+    { "group": "Browser", "label": "Find on Page", "keys": ["⌘", "F"] },
     { "group": "Browser", "label": "Hard Reload", "keys": ["⌘", "⇧", "R"] },
     { "group": "Terminal", "label": "Clear Screen", "keys": ["⌘", "K"] },
     { "group": "Terminal", "label": "Search Command History", "keys": ["⌃", "R"] },
@@ -23,6 +27,10 @@
     { "group": "macOS", "label": "Spotlight Search", "keys": ["⌘", "Space"] },
     { "group": "macOS", "label": "Mission Control", "keys": ["⌃", "↑"] },
     { "group": "macOS", "label": "Screenshot Selection", "keys": ["⌘", "⇧", "4"] },
-    { "group": "macOS", "label": "Quick Look", "keys": ["Space"] }
+    { "group": "macOS", "label": "Quick Look", "keys": ["Space"] },
+    { "group": "Accessibility", "label": "Toggle Zoom", "keys": ["⌥", "⌘", "8"] },
+    { "group": "Accessibility", "label": "Zoom In", "keys": ["⌥", "⌘", "="] },
+    { "group": "Accessibility", "label": "Zoom Out", "keys": ["⌥", "⌘", "-"] },
+    { "group": "Accessibility", "label": "Toggle VoiceOver", "keys": ["⌘", "F5"] }
   ]
 }

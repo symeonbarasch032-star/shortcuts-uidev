@@ -4,7 +4,7 @@ A reference collection of keyboard shortcuts for UI development, plus a small Re
 
 ## What's here
 
-- **`ShortcutPalette.jsx`** — a command palette (press `/` or `⌘K` to open, arrow keys to navigate). Built with React and Tailwind utility classes.
+- **`ShortcutPalette.jsx`** — a command palette (press `/` or `⌘K` to open, arrow keys to navigate, Enter to select — selecting also copies the key combo to your clipboard). Built with React and Tailwind utility classes.
 - **`shortcuts.json`** — the shortcut data behind the component, organized by category, so it can be reused elsewhere.
 
 ## Using the component
@@ -26,7 +26,7 @@ npx tailwindcss init
 
 ## Categories covered
 
-Editor · DevTools · Design tools · Browser · Terminal · macOS system
+Editor · DevTools · Design tools · Browser · Terminal · macOS system · Accessibility
 
 ## License
 
