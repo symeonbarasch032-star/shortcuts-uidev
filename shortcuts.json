@@ -1,0 +1,28 @@
+{
+  "shortcuts": [
+    { "group": "Editor", "label": "Command Palette", "keys": ["⌘", "⇧", "P"] },
+    { "group": "Editor", "label": "Quick Open File", "keys": ["⌘", "P"] },
+    { "group": "Editor", "label": "Toggle Terminal", "keys": ["⌃", "`"] },
+    { "group": "Editor", "label": "Add Cursor Below", "keys": ["⌘", "D"] },
+    { "group": "Editor", "label": "Format Document", "keys": ["⇧", "⌥", "F"] },
+    { "group": "Editor", "label": "Go to Definition", "keys": ["F12"] },
+    { "group": "DevTools", "label": "Open DevTools", "keys": ["⌘", "⌥", "I"] },
+    { "group": "DevTools", "label": "Inspect Element", "keys": ["⌘", "⇧", "C"] },
+    { "group": "DevTools", "label": "Toggle Device Toolbar", "keys": ["⌘", "⇧", "M"] },
+    { "group": "DevTools", "label": "Open Console", "keys": ["⌘", "⌥", "J"] },
+    { "group": "Design", "label": "Zoom to Fit", "keys": ["⇧", "1"] },
+    { "group": "Design", "label": "Insert Frame", "keys": ["F"] },
+    { "group": "Design", "label": "Create Component", "keys": ["⌘", "⌥", "K"] },
+    { "group": "Browser", "label": "Hard Reload", "keys": ["⌘", "⇧", "R"] },
+    { "group": "Terminal", "label": "Clear Screen", "keys": ["⌘", "K"] },
+    { "group": "Terminal", "label": "Search Command History", "keys": ["⌃", "R"] },
+    { "group": "Terminal", "label": "Move to Start of Line", "keys": ["⌃", "A"] },
+    { "group": "Terminal", "label": "Move to End of Line", "keys": ["⌃", "E"] },
+    { "group": "Terminal", "label": "Cancel Running Command", "keys": ["⌃", "C"] },
+    { "group": "Terminal", "label": "Autocomplete", "keys": ["Tab"] },
+    { "group": "macOS", "label": "Spotlight Search", "keys": ["⌘", "Space"] },
+    { "group": "macOS", "label": "Mission Control", "keys": ["⌃", "↑"] },
+    { "group": "macOS", "label": "Screenshot Selection", "keys": ["⌘", "⇧", "4"] },
+    { "group": "macOS", "label": "Quick Look", "keys": ["Space"] }
+  ]
+}
