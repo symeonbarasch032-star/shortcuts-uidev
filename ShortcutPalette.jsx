@@ -26,7 +26,25 @@ const COMMANDS = [
   { group: "Design", label: "Zoom to Fit", keys: ["⇧", "1"] },
   { group: "Design", label: "Insert Frame", keys: ["F"] },
   { group: "Design", label: "Create Component", keys: ["⌘", "⌥", "K"] },
+  { group: "Browser", label: "New Tab", keys: ["⌘", "T"] },
+  { group: "Browser", label: "Reopen Closed Tab", keys: ["⌘", "⇧", "T"] },
+  { group: "Browser", label: "Focus Address Bar", keys: ["⌘", "L"] },
+  { group: "Browser", label: "Find on Page", keys: ["⌘", "F"] },
   { group: "Browser", label: "Hard Reload", keys: ["⌘", "⇧", "R"] },
+  { group: "Terminal", label: "Clear Screen", keys: ["⌘", "K"] },
+  { group: "Terminal", label: "Search Command History", keys: ["⌃", "R"] },
+  { group: "Terminal", label: "Move to Start of Line", keys: ["⌃", "A"] },
+  { group: "Terminal", label: "Move to End of Line", keys: ["⌃", "E"] },
+  { group: "Terminal", label: "Cancel Running Command", keys: ["⌃", "C"] },
+  { group: "Terminal", label: "Autocomplete", keys: ["Tab"] },
+  { group: "macOS", label: "Spotlight Search", keys: ["⌘", "Space"] },
+  { group: "macOS", label: "Mission Control", keys: ["⌃", "↑"] },
+  { group: "macOS", label: "Screenshot Selection", keys: ["⌘", "⇧", "4"] },
+  { group: "macOS", label: "Quick Look", keys: ["Space"] },
+  { group: "Accessibility", label: "Toggle Zoom", keys: ["⌥", "⌘", "8"] },
+  { group: "Accessibility", label: "Zoom In", keys: ["⌥", "⌘", "="] },
+  { group: "Accessibility", label: "Zoom Out", keys: ["⌥", "⌘", "-"] },
+  { group: "Accessibility", label: "Toggle VoiceOver", keys: ["⌘", "F5"] },
 ];
 
 function Key({ children }) {
@@ -82,7 +100,11 @@ export default function ShortcutPalette() {
   }, [toast]);
 
   function selectCommand(cmd) {
-    setToast(`${cmd.label} — ${cmd.keys.join(" ")}`);
+    const combo = cmd.keys.join(" ");
+    if (typeof navigator !== "undefined" && navigator.clipboard?.writeText) {
+      navigator.clipboard.writeText(combo).catch(() => {});
+    }
+    setToast(`${combo} copied — ${cmd.label}`);
     setIsOpen(false);
     setQuery("");
   }
@@ -245,7 +267,7 @@ export default function ShortcutPalette() {
                 <Key>↓</Key> navigate
               </span>
               <span className="flex items-center gap-1">
-                <Key>↵</Key> select
+                <Key>↵</Key> copy
               </span>
               <span className="flex items-center gap-1">
                 <Key>esc</Key> close
